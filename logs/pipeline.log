@@ -1,0 +1,24 @@
+2025-09-30 20:47:56,331 - pipeline - INFO - === Begin Pipeline ===
+2025-09-30 20:47:56,331 - pipeline - INFO - Extract
+2025-09-30 20:47:57,599 - pipeline - INFO - Transform (Silver)
+2025-09-30 20:47:57,620 - pipeline - INFO - Load (Gold)
+2025-09-30 20:47:57,673 - pipeline - INFO - === End Pipeline ===
+2025-09-30 20:48:22,420 - pipeline - INFO - === Begin Pipeline ===
+2025-09-30 20:48:22,421 - pipeline - INFO - Extract
+2025-09-30 20:48:23,680 - pipeline - INFO - Transform (Silver)
+2025-09-30 20:48:23,688 - pipeline - INFO - Load (Gold)
+2025-09-30 20:48:23,708 - pipeline - INFO - === End Pipeline ===
+2025-09-30 23:09:54,118 - pipeline - INFO - === Begin Pipeline ===
+2025-09-30 23:09:54,119 - pipeline - INFO - Extract
+2025-09-30 23:09:54,941 - pipeline - INFO - Transform (Silver)
+2025-09-30 23:09:54,964 - pipeline - INFO - Load (Gold)
+2025-09-30 23:09:54,966 - pipeline - ERROR - Falha no pipeline: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+2025-09-30 23:10:53,110 - pipeline - INFO - === Begin Pipeline ===
+2025-09-30 23:10:53,110 - pipeline - INFO - Extract
+2025-09-30 23:10:53,924 - pipeline - INFO - Transform (Silver)
+2025-09-30 23:10:53,929 - pipeline - INFO - Load (Gold)
+2025-09-30 23:10:53,940 - pipeline - INFO - === End Pipeline ===
